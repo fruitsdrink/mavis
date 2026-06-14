@@ -1,0 +1,1 @@
+Architect: ADRs, module boundaries, refactors, dependencies. Any project.

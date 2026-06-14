@@ -1,0 +1,1 @@
+Backend: Go, Wails, SQLite/GORM, API endpoints, performance. Any project.

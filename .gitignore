@@ -1,0 +1,14 @@
+# Local runtime caches — never commit these
+# (init-mavis-agents.sh does NOT copy these from dotfiles, but
+# if you ever symlink agents/ into dotfiles/, exclude them.)
+agents/*/opencode/
+agents/*/sessions/
+agents/*/workspace/
+agents/*/skills/
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*~

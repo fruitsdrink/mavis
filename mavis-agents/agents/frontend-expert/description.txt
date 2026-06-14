@@ -1,0 +1,1 @@
+Frontend: React/TypeScript, TipTap, TanStack Router/Query, styling, accessibility. Any project.
